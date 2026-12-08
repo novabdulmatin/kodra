@@ -1,0 +1,1 @@
+{"dependencies":{"react":"*","next":"*"},"devDependencies":{"typescript":"*"},"scripts":{"lint":"next lint","typecheck":"tsc --noEmit","test":"vitest run","build":"next build"}}

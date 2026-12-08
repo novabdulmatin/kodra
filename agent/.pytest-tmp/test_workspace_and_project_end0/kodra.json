@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "name": "test_workspace_and_project_end0",
+  "description": "AI-assisted software engineering project",
+  "workspace_root": "C:\\Users\\habdu matin\\Kodra\\agent\\.pytest-tmp\\test_workspace_and_project_end0",
+  "tech_stack": [
+    "Python"
+  ],
+  "guidelines": [
+    "Maintain clean modular code architecture",
+    "Ensure execution safety within workspace boundary",
+    "Write automated unit tests for new features"
+  ],
+  "memory": {
+    "architecture_style": "modular",
+    "execution_engine": "Python/Go",
+    "plan_approval_required": true
+  },
+  "history": [],
+  "created_at": "2026-11-27T06:49:48.405286+00:00",
+  "updated_at": "2026-11-27T06:49:48.405319+00:00"
+}
